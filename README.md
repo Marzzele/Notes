@@ -42,6 +42,12 @@
 
 > **Note on Windows SmartScreen:** Because the executable is distributed without a commercial code-signing certificate, Windows SmartScreen may show a warning on the first launch. Click **More info** → **Run anyway**.
 
+## Support the Project
+
+**Notes** is completely free, with no ads, tracking, or subscriptions. If you find the app useful, you can support the development of future updates and new tools on Boosty:
+
+[![Boosty](https://img.shields.io/badge/Boosty-Support_the_Author-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/anklav_dev)
+
 ---
 
 ## Русский
@@ -78,3 +84,9 @@
 - **Компоненты:** [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) (в Windows 11 и актуальных версиях Windows 10 уже встроен).
 
 > **Примечание о Windows SmartScreen:** Поскольку приложение распространяется без платной цифровой подписи, при первом запуске Windows может показать окно защиты. Нажмите **«Подробнее»** → **«Выполнить в любом случае»**.
+
+## Поддержка проекта
+
+**Notes** распространяется полностью бесплатно, без рекламы, слежки и подписок. Если программа оказалась полезной, поддержать разработку следующих обновлений и новых утилит можно на Boosty:
+
+[![Boosty](https://img.shields.io/badge/Boosty-Поддержать_автора-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/anklav_dev)
